@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.pptx
+*.docx
+*.zip
+bench_out.txt
+benchmark_result.txt
+test_result.txt
+test_benchmark.txt
+操作指南.txt
+.vscode/
+.idea/
